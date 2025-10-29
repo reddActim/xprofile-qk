@@ -1,0 +1,308 @@
+{
+  "browserName": "electron",
+  "browserPath": "",
+  "browserVersion": "118.0.5993.159",
+  "config": {
+    "projectRoot": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment",
+    "projectName": "assessment",
+    "configFile": "cypress.config.js",
+    "isTextTerminal": true,
+    "animationDistanceThreshold": 5,
+    "arch": "x64",
+    "baseUrl": null,
+    "blockHosts": null,
+    "chromeWebSecurity": true,
+    "clientCertificates": [],
+    "defaultBrowser": null,
+    "defaultCommandTimeout": 4000,
+    "downloadsFolder": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment/cypress/downloads",
+    "env": {},
+    "execTimeout": 60000,
+    "experimentalCspAllowList": false,
+    "experimentalFetchPolyfill": false,
+    "experimentalInteractiveRunEvents": false,
+    "experimentalRunAllSpecs": false,
+    "experimentalMemoryManagement": false,
+    "experimentalModifyObstructiveThirdPartyCode": false,
+    "experimentalSkipDomainInjection": null,
+    "experimentalJustInTimeCompile": false,
+    "experimentalOriginDependencies": false,
+    "experimentalSourceRewriting": false,
+    "experimentalSingleTabRunMode": false,
+    "experimentalStudio": false,
+    "experimentalWebKitSupport": false,
+    "fileServerFolder": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment",
+    "fixturesFolder": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment/cypress/fixtures",
+    "excludeSpecPattern": "*.hot-update.js",
+    "includeShadowDom": false,
+    "keystrokeDelay": 0,
+    "modifyObstructiveCode": true,
+    "numTestsKeptInMemory": 0,
+    "platform": "linux",
+    "pageLoadTimeout": 60000,
+    "port": 38061,
+    "projectId": null,
+    "redirectionLimit": 20,
+    "reporter": "spec",
+    "reporterOptions": null,
+    "requestTimeout": 5000,
+    "resolvedNodePath": "/usr/bin/node",
+    "resolvedNodeVersion": "16.20.2",
+    "responseTimeout": 30000,
+    "retries": {
+      "runMode": 0,
+      "openMode": 0
+    },
+    "screenshotOnRunFailure": true,
+    "screenshotsFolder": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment/cypress/screenshots",
+    "slowTestThreshold": 10000,
+    "scrollBehavior": "top",
+    "supportFile": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment/cypress/support/e2e.js",
+    "taskTimeout": 60000,
+    "testIsolation": true,
+    "trashAssetsBeforeRuns": true,
+    "userAgent": null,
+    "video": false,
+    "videoCompression": false,
+    "videosFolder": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment/cypress/videos",
+    "viewportHeight": 660,
+    "viewportWidth": 1000,
+    "waitForAnimations": true,
+    "watchForFileChanges": false,
+    "specPattern": "cypress/e2e/**/*.cy.{js,jsx,ts,tsx}",
+    "browsers": [
+      {
+        "channel": "stable",
+        "displayName": "Chrome",
+        "family": "chromium",
+        "majorVersion": "132",
+        "name": "chrome",
+        "path": "google-chrome",
+        "version": "132.0.6834.159"
+      },
+      {
+        "channel": "stable",
+        "displayName": "Chromium",
+        "family": "chromium",
+        "majorVersion": "112",
+        "name": "chromium",
+        "path": "chromium-browser",
+        "version": "112.0.5615.49"
+      },
+      {
+        "channel": "stable",
+        "displayName": "Electron",
+        "family": "chromium",
+        "majorVersion": 118,
+        "name": "electron",
+        "path": "",
+        "version": "118.0.5993.159"
+      }
+    ],
+    "cypressBinaryRoot": "/home/crio-user/.cache/Cypress/13.17.0/Cypress/resources/app",
+    "hosts": null,
+    "isInteractive": true,
+    "version": "13.17.0",
+    "testingType": "e2e",
+    "browser": null,
+    "cypressInternalEnv": "production"
+  },
+  "cypressVersion": "13.17.0",
+  "endedTestsAt": "2025-10-29T11:25:56.243Z",
+  "osName": "linux",
+  "osVersion": "Ubuntu - ",
+  "runs": [
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 10,
+        "passes": 9,
+        "pending": 0,
+        "failures": 1,
+        "start": "2025-10-29T11:25:46.369Z",
+        "end": "2025-10-29T11:25:56.249Z",
+        "duration": 9880
+      },
+      "screenshots": [
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment/cypress/screenshots/spec.cy.js/XProfile Tests -- has a profile picture with the correct styles (failed).png",
+          "takenAt": "2025-10-29T11:25:55.361Z",
+          "width": 1280
+        }
+      ],
+      "spec": {
+        "absolute": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment/cypress/e2e/spec.cy.js",
+        "fileExtension": ".js",
+        "fileName": "spec",
+        "name": "spec.cy.js",
+        "relative": "cypress/e2e/spec.cy.js"
+      },
+      "stats": {
+        "duration": 9886,
+        "endedAt": "2025-10-29T11:25:56.243Z",
+        "failures": 1,
+        "passes": 9,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2025-10-29T11:25:46.357Z",
+        "suites": 1,
+        "tests": 10
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 571,
+          "state": "passed",
+          "title": [
+            "XProfile Tests",
+            "has the correct title"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 223,
+          "state": "passed",
+          "title": [
+            "XProfile Tests",
+            "displays a profile picture"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 210,
+          "state": "passed",
+          "title": [
+            "XProfile Tests",
+            "shows the correct user name"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 204,
+          "state": "passed",
+          "title": [
+            "XProfile Tests",
+            "displays the correct job title"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 219,
+          "state": "passed",
+          "title": [
+            "XProfile Tests",
+            "has functioning social media links"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 202,
+          "state": "passed",
+          "title": [
+            "XProfile Tests",
+            "menu and settings icons are visible"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 201,
+          "state": "passed",
+          "title": [
+            "XProfile Tests",
+            "applies the correct styles to the profile box"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 206,
+          "state": "passed",
+          "title": [
+            "XProfile Tests",
+            "has correctly styled menu and setting icons"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "failed"
+            }
+          ],
+          "displayError": "AssertionError: Timed out retrying after 4000ms: expected '<div.profile-pic>' to have CSS property 'width' with the value '150px', but the value was '230.625px'\n    at Context.eval (webpack://xprofile/./cypress/e2e/spec.cy.js:51:7)",
+          "duration": 4736,
+          "state": "failed",
+          "title": [
+            "XProfile Tests",
+            "has a profile picture with the correct styles"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 243,
+          "state": "passed",
+          "title": [
+            "XProfile Tests",
+            "ensures social media images have the correct size and are clickable"
+          ]
+        }
+      ],
+      "video": null
+    }
+  ],
+  "startedTestsAt": "2025-10-29T11:25:46.357Z",
+  "totalDuration": 9886,
+  "totalFailed": 1,
+  "totalPassed": 9,
+  "totalPending": 0,
+  "totalSkipped": 0,
+  "totalSuites": 1,
+  "totalTests": 10
+}
