@@ -46,8 +46,12 @@
 
 .profile-pic
 {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
     display: flex;
     justify-content: center;
+    padding: 6px;
 }
 .title{
     display: flex;
@@ -60,8 +64,8 @@
 
 .profile-pic img {
     border-radius: 50%;
-    width: 150px;
-    height: 150px; /* This line ensures height is defined */
+    /* width: 150px; */
+    /* height: 150px;  */
     object-fit: cover; /* This line ensures proper fitting */
     padding: 6px;
     box-sizing: border-box;
