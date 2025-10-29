@@ -40,7 +40,7 @@
     "numTestsKeptInMemory": 0,
     "platform": "linux",
     "pageLoadTimeout": 60000,
-    "port": 33979,
+    "port": 42569,
     "projectId": null,
     "redirectionLimit": 20,
     "reporter": "spec",
@@ -108,7 +108,7 @@
     "cypressInternalEnv": "production"
   },
   "cypressVersion": "13.17.0",
-  "endedTestsAt": "2025-10-29T14:16:50.690Z",
+  "endedTestsAt": "2025-10-29T14:29:29.869Z",
   "osName": "linux",
   "osVersion": "Ubuntu - ",
   "runs": [
@@ -121,16 +121,16 @@
         "passes": 9,
         "pending": 0,
         "failures": 1,
-        "start": "2025-10-29T14:16:40.800Z",
-        "end": "2025-10-29T14:16:50.696Z",
-        "duration": 9896
+        "start": "2025-10-29T14:29:20.066Z",
+        "end": "2025-10-29T14:29:29.876Z",
+        "duration": 9810
       },
       "screenshots": [
         {
           "height": 720,
           "name": null,
           "path": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment/cypress/screenshots/spec.cy.js/XProfile Tests -- has a profile picture with the correct styles (failed).png",
-          "takenAt": "2025-10-29T14:16:49.810Z",
+          "takenAt": "2025-10-29T14:29:29.012Z",
           "width": 1280
         }
       ],
@@ -142,13 +142,13 @@
         "relative": "cypress/e2e/spec.cy.js"
       },
       "stats": {
-        "duration": 9899,
-        "endedAt": "2025-10-29T14:16:50.690Z",
+        "duration": 9813,
+        "endedAt": "2025-10-29T14:29:29.869Z",
         "failures": 1,
         "passes": 9,
         "pending": 0,
         "skipped": 0,
-        "startedAt": "2025-10-29T14:16:40.791Z",
+        "startedAt": "2025-10-29T14:29:20.056Z",
         "suites": 1,
         "tests": 10
       },
@@ -160,7 +160,7 @@
             }
           ],
           "displayError": null,
-          "duration": 509,
+          "duration": 459,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -174,7 +174,7 @@
             }
           ],
           "displayError": null,
-          "duration": 260,
+          "duration": 328,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -188,7 +188,7 @@
             }
           ],
           "displayError": null,
-          "duration": 214,
+          "duration": 194,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -202,7 +202,7 @@
             }
           ],
           "displayError": null,
-          "duration": 241,
+          "duration": 193,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -216,7 +216,7 @@
             }
           ],
           "displayError": null,
-          "duration": 199,
+          "duration": 166,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -230,7 +230,7 @@
             }
           ],
           "displayError": null,
-          "duration": 206,
+          "duration": 201,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -244,7 +244,7 @@
             }
           ],
           "displayError": null,
-          "duration": 211,
+          "duration": 215,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -258,7 +258,7 @@
             }
           ],
           "displayError": null,
-          "duration": 206,
+          "duration": 211,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -272,7 +272,7 @@
             }
           ],
           "displayError": "AssertionError: Timed out retrying after 4000ms: expected '<div.profile-pic>' to have CSS property 'width' with the value '150px', but the value was '230.625px'\n    at Context.eval (webpack://xprofile/./cypress/e2e/spec.cy.js:51:7)",
-          "duration": 4770,
+          "duration": 4733,
           "state": "failed",
           "title": [
             "XProfile Tests",
@@ -286,7 +286,7 @@
             }
           ],
           "displayError": null,
-          "duration": 208,
+          "duration": 230,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -297,8 +297,8 @@
       "video": null
     }
   ],
-  "startedTestsAt": "2025-10-29T14:16:40.791Z",
-  "totalDuration": 9899,
+  "startedTestsAt": "2025-10-29T14:29:20.056Z",
+  "totalDuration": 9813,
   "totalFailed": 1,
   "totalPassed": 9,
   "totalPending": 0,

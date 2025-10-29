@@ -57,14 +57,16 @@
     padding-top: 15px;
     padding-bottom: 15px;
 }
+
 .profile-pic img {
-    border-radius: 50%;
+    /* border-radius: 50%; */
     width: 150px;
+    height: 150px; /* This line ensures height is defined */
+    object-fit: cover; /* This line ensures proper fitting */
     padding: 6px;
     box-sizing: border-box;
     display: block;
-}
-
+   }
 
 .linkImage
 {
