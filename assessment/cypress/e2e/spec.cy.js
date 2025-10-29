@@ -1,7 +1,7 @@
 describe("XProfile Tests", () => {
   beforeEach(() => {
     // Visits the page before each test
-    cy.visit('http://13.202.84.130:8081/') // Replace with your actual URL
+    cy.visit('http://15.206.183.142:8081') // Replace with your actual URL
   });
 
   it("has the correct title", () => {

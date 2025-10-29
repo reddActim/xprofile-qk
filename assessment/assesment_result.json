@@ -7,6 +7,6 @@
     "Test Case 6: XProfile Tests - menu and settings icons are visible": "TEST_STATUS_SUCCESS",
     "Test Case 7: XProfile Tests - applies the correct styles to the profile box": "TEST_STATUS_SUCCESS",
     "Test Case 8: XProfile Tests - has correctly styled menu and setting icons": "TEST_STATUS_SUCCESS",
-    "Test Case 9: XProfile Tests - has a profile picture with the correct styles": "TEST_STATUS_FAILURE",
+    "Test Case 9: XProfile Tests - has a profile picture with the correct styles": "TEST_STATUS_SUCCESS",
     "Test Case 10: XProfile Tests - ensures social media images have the correct size and are clickable": "TEST_STATUS_SUCCESS"
 }

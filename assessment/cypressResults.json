@@ -40,7 +40,7 @@
     "numTestsKeptInMemory": 0,
     "platform": "linux",
     "pageLoadTimeout": 60000,
-    "port": 38061,
+    "port": 33979,
     "projectId": null,
     "redirectionLimit": 20,
     "reporter": "spec",
@@ -108,7 +108,7 @@
     "cypressInternalEnv": "production"
   },
   "cypressVersion": "13.17.0",
-  "endedTestsAt": "2025-10-29T11:25:56.243Z",
+  "endedTestsAt": "2025-10-29T14:16:50.690Z",
   "osName": "linux",
   "osVersion": "Ubuntu - ",
   "runs": [
@@ -121,16 +121,16 @@
         "passes": 9,
         "pending": 0,
         "failures": 1,
-        "start": "2025-10-29T11:25:46.369Z",
-        "end": "2025-10-29T11:25:56.249Z",
-        "duration": 9880
+        "start": "2025-10-29T14:16:40.800Z",
+        "end": "2025-10-29T14:16:50.696Z",
+        "duration": 9896
       },
       "screenshots": [
         {
           "height": 720,
           "name": null,
           "path": "/home/crio-user/workspace/reddactim-ME_FE_BUILDOUT_XPROFILE/assessment/cypress/screenshots/spec.cy.js/XProfile Tests -- has a profile picture with the correct styles (failed).png",
-          "takenAt": "2025-10-29T11:25:55.361Z",
+          "takenAt": "2025-10-29T14:16:49.810Z",
           "width": 1280
         }
       ],
@@ -142,13 +142,13 @@
         "relative": "cypress/e2e/spec.cy.js"
       },
       "stats": {
-        "duration": 9886,
-        "endedAt": "2025-10-29T11:25:56.243Z",
+        "duration": 9899,
+        "endedAt": "2025-10-29T14:16:50.690Z",
         "failures": 1,
         "passes": 9,
         "pending": 0,
         "skipped": 0,
-        "startedAt": "2025-10-29T11:25:46.357Z",
+        "startedAt": "2025-10-29T14:16:40.791Z",
         "suites": 1,
         "tests": 10
       },
@@ -160,7 +160,7 @@
             }
           ],
           "displayError": null,
-          "duration": 571,
+          "duration": 509,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -174,7 +174,7 @@
             }
           ],
           "displayError": null,
-          "duration": 223,
+          "duration": 260,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -188,7 +188,7 @@
             }
           ],
           "displayError": null,
-          "duration": 210,
+          "duration": 214,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -202,7 +202,7 @@
             }
           ],
           "displayError": null,
-          "duration": 204,
+          "duration": 241,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -216,7 +216,7 @@
             }
           ],
           "displayError": null,
-          "duration": 219,
+          "duration": 199,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -230,7 +230,7 @@
             }
           ],
           "displayError": null,
-          "duration": 202,
+          "duration": 206,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -244,7 +244,7 @@
             }
           ],
           "displayError": null,
-          "duration": 201,
+          "duration": 211,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -272,7 +272,7 @@
             }
           ],
           "displayError": "AssertionError: Timed out retrying after 4000ms: expected '<div.profile-pic>' to have CSS property 'width' with the value '150px', but the value was '230.625px'\n    at Context.eval (webpack://xprofile/./cypress/e2e/spec.cy.js:51:7)",
-          "duration": 4736,
+          "duration": 4770,
           "state": "failed",
           "title": [
             "XProfile Tests",
@@ -286,7 +286,7 @@
             }
           ],
           "displayError": null,
-          "duration": 243,
+          "duration": 208,
           "state": "passed",
           "title": [
             "XProfile Tests",
@@ -297,8 +297,8 @@
       "video": null
     }
   ],
-  "startedTestsAt": "2025-10-29T11:25:46.357Z",
-  "totalDuration": 9886,
+  "startedTestsAt": "2025-10-29T14:16:40.791Z",
+  "totalDuration": 9899,
   "totalFailed": 1,
   "totalPassed": 9,
   "totalPending": 0,
